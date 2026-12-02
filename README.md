@@ -1,38 +1,67 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Moltazim-Data/moltazim-data/main/assets/profile-banner.svg" width="100%" alt="Abdelhamid Moltazim profile banner" />
+<img src="https://raw.githubusercontent.com/Moltazim-Data/moltazim-data/main/assets/profile-banner.svg" width="100%" alt="Abdelhamid Moltazim — Data, BI and AI solutions" />
 
-<a href="https://moltazimdata.com"><img src="https://img.shields.io/badge/PORTFOLIO-1f6f57?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<br/>
+
+<a href="https://moltazimdata.com"><img src="https://img.shields.io/badge/PORTFOLIO-173F35?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/abdelhamid-moltazim"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:moltazim10@gmail.com"><img src="https://img.shields.io/badge/CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:moltazim10@gmail.com"><img src="https://img.shields.io/badge/EMAIL-444B55?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+**DATA ANALYTICS · BUSINESS INTELLIGENCE · APPLIED AI**
+
+*Turning complex data and workflows into clear, useful business solutions.*
 
 </div>
 
 ---
 
-## About
+## 👋 About me
 
-Data & Business Analyst with a background in **applied mathematics, computer science and business**, focused on Business Intelligence, AI-powered applications and workflow automation. I turn operational data into trusted datasets, useful KPIs and practical tools that help teams make better decisions and reduce repetitive work.
+I'm a Data & Business Analyst with a background in **applied mathematics, computer science and business**. I work across analytics, BI, AI-powered applications and workflow automation — translating operational questions into trusted data, useful KPIs and practical tools.
 
-- **25+ clients** supported through data and analytics projects since 2023
-- Core toolkit: **SQL · Python · Power BI · Excel**
-- Focus areas: **BI & analytics · AI agents · data governance · process automation · data quality**
+<table>
+<tr>
+<td align="center" width="33%">
+<strong>25+</strong><br/>
+<sub>Clients supported since 2023</sub>
+</td>
+<td align="center" width="33%">
+<strong>SQL · Python</strong><br/>
+<sub>Core data toolkit</sub>
+</td>
+<td align="center" width="33%">
+<strong>BI · AI · Automation</strong><br/>
+<sub>Areas of focus</sub>
+</td>
+</tr>
+</table>
 
----
+**Currently interested in:** Data Analyst, BI Analyst, Analytics & Automation, and Junior AI/Data Solutions opportunities in Vienna or remote/hybrid.
 
-## Tech stack
+## 🧰 Toolkit
 
 <div align="center">
+
+**DATA & PROGRAMMING**
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+**BI & BUSINESS TOOLS**
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+
+**AI & ENGINEERING**
+
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-5B6DCD?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-5B6DCD?style=flat-square)
 ![Automation](https://img.shields.io/badge/Workflow_Automation-1F9D77?style=flat-square&logo=zapier&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -41,40 +70,42 @@ Data & Business Analyst with a background in **applied mathematics, computer sci
 
 ---
 
-## AI & Automation
+## 🤖 AI & automation
 
 I build practical AI-enabled workflows with an emphasis on **grounded outputs, clear tool boundaries, privacy and human review**.
 
-- **AI agents & tool calling** — connect language models to business systems and governed data tools.
-- **RAG (retrieval-augmented generation)** — ground responses in relevant knowledge-base content.
-- **MCP integrations** — expose analytics tools to compatible AI clients through the Model Context Protocol.
-- **AI governance** — assess use cases, data risks, transparency and human oversight.
-- **Workflow automation** — design repeatable processes with Python, n8n and Microsoft Power Platform.
+| Focus | What I build |
+|:--|:--|
+| AI agents & tool calling | Connect language models to business systems and governed data tools |
+| Retrieval-augmented generation | Ground responses in relevant knowledge-base content |
+| MCP integrations | Expose analytics tools to compatible AI clients |
+| AI governance | Assess use cases, data risks, transparency and human oversight |
+| Workflow automation | Design repeatable processes with Python, n8n and Microsoft Power Platform |
 
----
+## ✨ Featured projects
 
-## Featured AI & Automation Projects
+A selection of projects exploring applied AI, governed automation and analytics.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AI Inbox Agent – Real Estate
-**Python · RAG · FastAPI · OpenAI/Anthropic · n8n**
+### 🤖 AI Inbox Agent
+**Python · RAG · FastAPI · LLMs**
 
-Email agent that classifies requests, retrieves knowledge, prepares CRM or repair actions and drafts replies. Sensitive cases are routed to human review.
+Classifies real-estate requests, retrieves relevant knowledge, prepares CRM or repair actions and drafts replies. Sensitive cases are routed for human review.
 
-[Repository ↗](https://github.com/Moltazim-Data/AI-Inbox-Agent-Real-Estate)
+[View repository →](https://github.com/Moltazim-Data/AI-Inbox-Agent-Real-Estate)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧠 Data Warehouse AI Agent
-**Python · MCP · DuckDB · LLM tool calling**
+**Python · MCP · DuckDB**
 
-Ask business questions of a data warehouse using agreed KPI definitions and guarded, read-only SQL tools. Includes tool traces and an offline evaluation suite.
+Ask business questions using agreed KPI definitions and guarded, read-only SQL tools. Includes tool traces and an offline evaluation suite.
 
-[Repository ↗](https://github.com/Moltazim-Data/Data-Warehouse-AI-Agent)
+[View repository →](https://github.com/Moltazim-Data/Data-Warehouse-AI-Agent)
 
 </td>
 </tr>
@@ -84,19 +115,19 @@ Ask business questions of a data warehouse using agreed KPI definitions and guar
 ### 🛡️ Data & AI Governance Toolkit
 **Python · Data Quality · GDPR · EU AI Act**
 
-Automated data catalog, personal-data detection, data contracts, quality checks, AI-system findings and generated model cards.
+Data catalog, personal-data detection, data contracts, quality checks, AI-system findings and generated model cards.
 
-[Repository ↗](https://github.com/Moltazim-Data/Data-AI-Governance-Toolkit)
+[View repository →](https://github.com/Moltazim-Data/Data-AI-Governance-Toolkit)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎫 AI Support Ticket Triage
-**Python · scikit-learn · LLM · GitHub Actions**
+**Python · scikit-learn · LLM**
 
 Classifies ticket topics and urgency, routes uncertain cases to human review and offers an optional LLM comparison.
 
-[Repository ↗](https://github.com/Moltazim-Data/AI-Support-Ticket-Triage)
+[View repository →](https://github.com/Moltazim-Data/AI-Support-Ticket-Triage)
 
 </td>
 </tr>
@@ -104,11 +135,11 @@ Classifies ticket topics and urgency, routes uncertain cases to human review and
 <td width="50%" valign="top">
 
 ### 📋 AI Governance Starter Kit
-**Python · Excel · AI risk assessment**
+**Python · Excel · Risk assessment**
 
 Use-case register, preliminary risk classifier, AI usage policy, GDPR checklist and AI-literacy training materials.
 
-[Repository ↗](https://github.com/Moltazim-Data/AI-Governance-Starter-Kit)
+[View repository →](https://github.com/Moltazim-Data/AI-Governance-Starter-Kit)
 
 </td>
 <td width="50%" valign="top">
@@ -118,17 +149,17 @@ Use-case register, preliminary risk classifier, AI usage policy, GDPR checklist 
 
 Combines CRM, billing and product-usage data into a customer view, segments accounts and prepares consent-aware CRM workflows.
 
-[Repository ↗](https://github.com/Moltazim-Data/Customer-360-Marketing-Automation)
+[View repository →](https://github.com/Moltazim-Data/Customer-360-Marketing-Automation)
 
 </td>
 </tr>
 </table>
 
-> **Project transparency:** Several projects use synthetic or fictional datasets. Reported metrics describe the documented sample evaluations, not verified production performance. Some integrations are prototypes or build specifications rather than live deployments; see each repository's README for scope and limitations.
+<sub>**Project transparency:** Several projects use synthetic or fictional datasets. Reported metrics describe documented sample evaluations, not verified production performance. Some integrations are prototypes or build specifications rather than live deployments; each repository README explains its scope and limitations.</sub>
 
 ---
 
-## Selected Data & BI Projects
+## 📊 Data & BI projects
 
 <table>
 <tr>
@@ -139,7 +170,7 @@ Combines CRM, billing and product-usage data into a customer view, segments acco
 
 Warehouse workflow, SQL transformations and analytics-ready marts.
 
-[Repository ↗](https://github.com/Moltazim-Data/ecommerce-analytics-bigquery-powerbi)
+[View repository →](https://github.com/Moltazim-Data/ecommerce-analytics-bigquery-powerbi)
 
 </td>
 <td width="50%" valign="top">
@@ -149,7 +180,7 @@ Warehouse workflow, SQL transformations and analytics-ready marts.
 
 Customer value segments, repeat behavior and cohort exploration.
 
-[Repository ↗](https://github.com/Moltazim-Data/Ecommerce-RFM-Analytics)
+[View repository →](https://github.com/Moltazim-Data/Ecommerce-RFM-Analytics)
 
 </td>
 </tr>
@@ -161,7 +192,7 @@ Customer value segments, repeat behavior and cohort exploration.
 
 Reusable pipeline structure, quality checks and reporting.
 
-[Repository ↗](https://github.com/Moltazim-Data/ETL-Data-Quality-Framework)
+[View repository →](https://github.com/Moltazim-Data/ETL-Data-Quality-Framework)
 
 </td>
 <td width="50%" valign="top">
@@ -171,7 +202,7 @@ Reusable pipeline structure, quality checks and reporting.
 
 Conversion, pipeline tracking and sales-cycle analysis.
 
-[Repository ↗](https://github.com/Moltazim-Data/Revenue-Operations-Sales-Pipeline-Analytics)
+[View repository →](https://github.com/Moltazim-Data/Revenue-Operations-Sales-Pipeline-Analytics)
 
 </td>
 </tr>
@@ -183,7 +214,7 @@ Conversion, pipeline tracking and sales-cycle analysis.
 
 Supplier comparisons across cost, lead time and quality indicators.
 
-[Repository ↗](https://github.com/Moltazim-Data/Procurement-Cost-Optimization)
+[View repository →](https://github.com/Moltazim-Data/Procurement-Cost-Optimization)
 
 </td>
 <td width="50%" valign="top">
@@ -193,7 +224,7 @@ Supplier comparisons across cost, lead time and quality indicators.
 
 KPI measures and connected workbook reporting workflow.
 
-[Repository ↗](https://github.com/Moltazim-Data/PowerBI-SharePoint-Sales-Analytics)
+[View repository →](https://github.com/Moltazim-Data/PowerBI-SharePoint-Sales-Analytics)
 
 </td>
 </tr>
@@ -201,24 +232,20 @@ KPI measures and connected workbook reporting workflow.
 
 ---
 
-## GitHub metrics
+## 📈 GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Moltazim-Data&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&title_color=62d6a5&icon_color=62d6a5" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moltazim-Data&layout=compact&hide_border=true&theme=github_dark&title_color=62d6a5" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Moltazim-Data&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark&title_color=62d6a5&icon_color=62d6a5" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moltazim-Data&layout=compact&hide_border=true&theme=github_dark&title_color=62d6a5" alt="Most used languages" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Moltazim-Data&hide_border=true&theme=github-dark-blue" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Moltazim-Data&hide_border=true&theme=github-dark-blue" alt="GitHub contribution streak" />
 
-</div>
+<br/><br/>
 
-### Contribution activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Moltazim-Data&theme=github-compact&hide_border=true&area=true&color=62d6a5&line=62d6a5&point=ffffff" width="100%" alt="GitHub contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Moltazim-Data&theme=github-compact&hide_border=true&area=true&color=62d6a5&line=62d6a5&point=ffffff" width="100%" alt="Contribution activity graph" />
 
 <img src="https://raw.githubusercontent.com/Moltazim-Data/moltazim-data/output/snake-dark.svg" width="100%" alt="Animated contribution snake" />
 
@@ -226,20 +253,24 @@ KPI measures and connected workbook reporting workflow.
 
 ---
 
-## Background
+## 🎓 Background
 
-- **Master’s coursework** in Scientific Computing · Strasbourg (2019–2021)
+- **Master’s coursework in Scientific Computing** · Strasbourg (2019–2021)
 - Applied mathematics & computer science
 - Google Data Analytics Certificate
 - Software-development training at **42 Vienna**
-- Languages: **German (B2) · English · French · Arabic**
+- **Languages:** German (B2) · English · French · Arabic
 
-## Let's connect
+## 🤝 Let's connect
 
-Interested in **Data Analyst · BI Analyst · Analytics & Automation · Junior AI/Data Solutions** roles in Vienna or remote/hybrid.
+I'm open to conversations about **data analytics, business intelligence, AI applications and workflow automation**.
 
 <div align="center">
 
-<a href="https://moltazimdata.com">Portfolio</a> · <a href="https://www.linkedin.com/in/abdelhamid-moltazim">LinkedIn</a> · <a href="mailto:moltazim10@gmail.com">Email</a>
+<a href="https://moltazimdata.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/abdelhamid-moltazim"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+<a href="mailto:moltazim10@gmail.com"><strong>Email</strong></a>
+
+<sub>Vienna, Austria · Open to remote/hybrid opportunities</sub>
 
 </div>
