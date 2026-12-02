@@ -12,12 +12,11 @@
 
 ## About
 
-Data & Business Analyst with a background in **applied mathematics, computer science and business**, focused on Business Intelligence, AI-assisted workflows and automation. I transform messy operational data into trusted datasets, meaningful KPIs, clear reporting, and smarter processes.
-
+Data & Business Analyst with a background in **applied mathematics, computer science and business**, focused on Business Intelligence, AI-powered applications and workflow automation. I turn operational data into trusted datasets, useful KPIs and practical tools that help teams make better decisions and reduce repetitive work.
 
 - **25+ clients** supported through data and analytics projects since 2023
 - Core toolkit: **SQL · Python · Power BI · Excel**
-- Focus areas: **BI & analytics · AI applications · process/workflow automation · data quality**
+- Focus areas: **BI & analytics · AI agents · data governance · process automation · data quality**
 
 ---
 
@@ -32,8 +31,9 @@ Data & Business Analyst with a background in **applied mathematics, computer sci
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![AI](https://img.shields.io/badge/AI-Applications-7C3AED?style=flat-square&logo=openai&logoColor=white)
-![Automation](https://img.shields.io/badge/Workflow-Automation-1F9D77?style=flat-square&logo=zapier&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-5B6DCD?style=flat-square)
+![Automation](https://img.shields.io/badge/Workflow_Automation-1F9D77?style=flat-square&logo=zapier&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
@@ -43,16 +43,92 @@ Data & Business Analyst with a background in **applied mathematics, computer sci
 
 ## AI & Automation
 
-Exploring how AI and automation can reduce repetitive work and make analytics workflows more useful.
+I build practical AI-enabled workflows with an emphasis on **grounded outputs, clear tool boundaries, privacy and human review**.
 
-- **AI-assisted analysis** — use AI to support exploration, interpretation, and insight communication
-- **Workflow automation** — streamline repeatable data preparation, reporting, and business tasks
-- **Python automation** — build scripts for practical data-processing and productivity workflows
-- **Human-in-the-loop** — keep outputs reviewable, grounded, and quality-checked
+- **AI agents & tool calling** — connect language models to business systems and governed data tools.
+- **RAG (retrieval-augmented generation)** — ground responses in relevant knowledge-base content.
+- **MCP integrations** — expose analytics tools to compatible AI clients through the Model Context Protocol.
+- **AI governance** — assess use cases, data risks, transparency and human oversight.
+- **Workflow automation** — design repeatable processes with Python, n8n and Microsoft Power Platform.
 
 ---
 
-## Selected work
+## Featured AI & Automation Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI Inbox Agent – Real Estate
+**Python · RAG · FastAPI · OpenAI/Anthropic · n8n**
+
+Email agent that classifies requests, retrieves knowledge, prepares CRM or repair actions and drafts replies. Sensitive cases are routed to human review.
+
+[Repository ↗](https://github.com/Moltazim-Data/AI-Inbox-Agent-Real-Estate)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 Data Warehouse AI Agent
+**Python · MCP · DuckDB · LLM tool calling**
+
+Ask business questions of a data warehouse using agreed KPI definitions and guarded, read-only SQL tools. Includes tool traces and an offline evaluation suite.
+
+[Repository ↗](https://github.com/Moltazim-Data/Data-Warehouse-AI-Agent)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ Data & AI Governance Toolkit
+**Python · Data Quality · GDPR · EU AI Act**
+
+Automated data catalog, personal-data detection, data contracts, quality checks, AI-system findings and generated model cards.
+
+[Repository ↗](https://github.com/Moltazim-Data/Data-AI-Governance-Toolkit)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎫 AI Support Ticket Triage
+**Python · scikit-learn · LLM · GitHub Actions**
+
+Classifies ticket topics and urgency, routes uncertain cases to human review and offers an optional LLM comparison.
+
+[Repository ↗](https://github.com/Moltazim-Data/AI-Support-Ticket-Triage)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📋 AI Governance Starter Kit
+**Python · Excel · AI risk assessment**
+
+Use-case register, preliminary risk classifier, AI usage policy, GDPR checklist and AI-literacy training materials.
+
+[Repository ↗](https://github.com/Moltazim-Data/AI-Governance-Starter-Kit)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔄 Customer 360 & Marketing Automation
+**Python · SQL · HubSpot · n8n**
+
+Combines CRM, billing and product-usage data into a customer view, segments accounts and prepares consent-aware CRM workflows.
+
+[Repository ↗](https://github.com/Moltazim-Data/Customer-360-Marketing-Automation)
+
+</td>
+</tr>
+</table>
+
+> **Project transparency:** Several projects use synthetic or fictional datasets. Reported metrics describe the documented sample evaluations, not verified production performance. Some integrations are prototypes or build specifications rather than live deployments; see each repository's README for scope and limitations.
+
+---
+
+## Selected Data & BI Projects
 
 <table>
 <tr>
@@ -61,7 +137,7 @@ Exploring how AI and automation can reduce repetitive work and make analytics wo
 ### 🛒 E-commerce Analytics
 **BigQuery · SQL · Power BI**
 
-Warehouse workflow, SQL transformations, and analytics-ready marts.
+Warehouse workflow, SQL transformations and analytics-ready marts.
 
 [Repository ↗](https://github.com/Moltazim-Data/ecommerce-analytics-bigquery-powerbi)
 
@@ -71,7 +147,7 @@ Warehouse workflow, SQL transformations, and analytics-ready marts.
 ### 🎯 Customer RFM Segmentation
 **Python · Analytics**
 
-Customer value segments, repeat behavior, and cohort exploration.
+Customer value segments, repeat behavior and cohort exploration.
 
 [Repository ↗](https://github.com/Moltazim-Data/Ecommerce-RFM-Analytics)
 
@@ -83,7 +159,7 @@ Customer value segments, repeat behavior, and cohort exploration.
 ### 🧪 ETL & Data Quality
 **Python · Validation · ETL**
 
-Reusable pipeline structure, quality checks, and reporting.
+Reusable pipeline structure, quality checks and reporting.
 
 [Repository ↗](https://github.com/Moltazim-Data/ETL-Data-Quality-Framework)
 
@@ -93,7 +169,7 @@ Reusable pipeline structure, quality checks, and reporting.
 ### 📈 Revenue Operations Analytics
 **Sales funnel · Pipeline KPIs**
 
-Conversion, pipeline tracking, and sales-cycle analysis.
+Conversion, pipeline tracking and sales-cycle analysis.
 
 [Repository ↗](https://github.com/Moltazim-Data/Revenue-Operations-Sales-Pipeline-Analytics)
 
@@ -102,32 +178,10 @@ Conversion, pipeline tracking, and sales-cycle analysis.
 <tr>
 <td width="50%" valign="top">
 
-### 🎧 Customer Support Analytics
-**Service KPIs · SLA**
-
-Backlog, service levels, workload, and satisfaction metrics.
-
-[Repository ↗](https://github.com/Moltazim-Data/Customer-Support-Service-Analytics)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 AuditScopeData
-**Python · Streamlit**
-
-Data profiling and exploratory group comparisons.
-
-[Repository ↗](https://github.com/Moltazim-Data/AuditScopeData)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 🏭 Procurement Cost Analysis
-**Supplier scorecards**
+**Supplier scorecards · Python**
 
-Supplier comparisons across cost, lead time, and quality indicators.
+Supplier comparisons across cost, lead time and quality indicators.
 
 [Repository ↗](https://github.com/Moltazim-Data/Procurement-Cost-Optimization)
 
@@ -182,7 +236,7 @@ KPI measures and connected workbook reporting workflow.
 
 ## Let's connect
 
-Interested in **Data Analyst · BI Analyst · Analytics & Automation** roles in Vienna or remote/hybrid.
+Interested in **Data Analyst · BI Analyst · Analytics & Automation · Junior AI/Data Solutions** roles in Vienna or remote/hybrid.
 
 <div align="center">
 
